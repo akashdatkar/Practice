@@ -1,2 +1,0 @@
-Welcome to Git Branching
-This is the main branch.
